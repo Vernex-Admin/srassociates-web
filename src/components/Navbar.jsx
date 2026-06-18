@@ -15,28 +15,23 @@ const links = [
 export default function Navbar() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const [visible, setVisible] = useState(true);
 
   useEffect(() => {
-    let lastY = window.scrollY;
-
     const onScroll = () => {
       const currentY = window.scrollY;
       setScrolled(currentY > 10);
-      setVisible(currentY < 80 || currentY < lastY || open);
-      lastY = currentY;
     };
 
     onScroll();
     window.addEventListener("scroll", onScroll);
     return () => window.removeEventListener("scroll", onScroll);
-  }, [open]);
+  }, []);
 
   return (
-    <header className={`sticky top-0 z-50 bg-white/95 backdrop-blur transition duration-300 ${visible ? "translate-y-0" : "-translate-y-full"} ${scrolled ? "shadow-sm" : "border-b border-slate-100"}`}>
-      <nav className="container-shell flex h-[72px] items-center justify-between gap-6">
+    <header className={`sticky top-0 z-50 bg-brand-concrete/95 backdrop-blur transition duration-300 ${scrolled ? "shadow-sm" : "border-b border-slate-200"}`}>
+      <nav className="container-shell flex h-[82px] items-center justify-between gap-6 md:h-[72px]">
         <NavLink to="/" className="flex items-center" onClick={() => setOpen(false)}>
-          <img className="h-14 w-36 object-contain object-left" src={logo} alt="SR Associates logo" />
+          <img className="h-[68px] w-44 object-contain object-left md:h-14 md:w-36" src={logo} alt="SR Associates logo" />
         </NavLink>
 
         <div className="hidden items-center gap-8 lg:flex">
