@@ -1,0 +1,21 @@
+export const company = {
+  companyName: "SR Associates",
+  businessType: "Engineers & Contractors",
+  ownerName: "Mr. S.P. Siva Kumar",
+  phone: "9884047180",
+  whatsappNumber: "919884047180",
+  email: "srassociates55@gmail.com",
+  address: "No.96 Senthil Nagar, Chellpuniyam, Chengalpattu - 603209",
+  experience: "35+",
+  age: "60",
+  services: [
+    "Structural Rehabilitation",
+    "Guniting",
+    "Soil Nailing",
+    "Sand Blasting",
+    "Waterproofing",
+    "Fabrication Work",
+    "Interior Work",
+    "Renovation Works",
+  ],
+};
